@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Make the best flight game (best-flight-game-20261126-0057) — bangun game penerbangan lengkap yang bisa dimainkan di browser desktop dari file statis, dengan chase view, HUD altitude/speed/heading, runway dan ring, tiga misi, lalu verifikasi live di headless Chrome dan screenshot asli.
